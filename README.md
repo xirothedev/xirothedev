@@ -2,7 +2,7 @@
 
 # Lê Thành Trung
 
-**Software Engineer — NestJS · Next.js · LLM integration in production**
+**AI Driven Software Engineer — NestJS · Next.js · LLM integration in production**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xirothedev.site)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xirothedev/)

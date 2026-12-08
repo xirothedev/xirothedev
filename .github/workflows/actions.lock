@@ -11,7 +11,7 @@ workflows:
     '.github/workflows/pr-hygiene.yml': []
     '.github/workflows/secret-scan.yml': []
     '.github/workflows/snake.yml':
-        - 'crazy-max/ghaction-github-pages@v4.2.0'
+        - 'crazy-max/ghaction-github-pages@v5.0.0'
         - 'platane/snk@v3.5.0'
 dependencies:
     'actions/checkout@v4.3.1':
@@ -24,9 +24,9 @@ dependencies:
         commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
         owner_id: 44036562
         repo_id: 197814629
-    'crazy-max/ghaction-github-pages@v4.2.0':
-        ref: 'v4.2.0'
-        commit: 'sha1-df5cc2bfa78282ded844b354faee141f06b41865'
+    'crazy-max/ghaction-github-pages@v5.0.0':
+        ref: 'v5.0.0'
+        commit: 'sha1-1d6ee9b181a81033a16bd707a1401afa978daab4'
         owner_id: 1951866
         repo_id: 205586305
     'oven-sh/setup-bun@v2':

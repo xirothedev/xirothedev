@@ -16,6 +16,7 @@ jobs:
       BASE_REF: ${{ github.base_ref || 'main' }}
       KNOWN_CONTRIBUTOR_EMAILS: |
         lethanhtrung.trungle@gmail.com
+        363610374+xiro-steward[bot]@users.noreply.github.com
 
     steps:
       - name: Checkout code

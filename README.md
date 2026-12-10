@@ -86,7 +86,18 @@ Building production systems since 2022: **700+ PRs merged across three live plat
 </tr>
 </table>
 
-**More open source:** [opencode-office-plugin](https://github.com/xirothedev/opencode-office-plugin) · [claude-workflow-plugin](https://github.com/xirothedev/claude-workflow-plugin) · [skills](https://github.com/xirothedev/skills)
+### More open-source projects
+
+- [OpenOffice](https://github.com/The-Resonance-Team/openoffice) · Team project: a draft-first CLI for Word, Excel, and PowerPoint. I built session compaction to preserve recent context during long editing sessions.
+- [discord.ts](https://github.com/discord-ts-dev/discord.ts) · A NestJS-style Discord bot framework. I fixed dependency resolution across imported modules and added startup and shutdown lifecycle hooks.
+- [Orca Discord RPC](https://github.com/xirothedev/orca-discord-presence) · An Orca plugin that shows coding-agent activity and work time in Discord.
+- Also: [opencode-office-plugin](https://github.com/xirothedev/opencode-office-plugin) · [claude-workflow-plugin](https://github.com/xirothedev/claude-workflow-plugin) · [skills](https://github.com/xirothedev/skills)
+
+---
+
+## 🤝 Open-source contributions
+
+- **CodexBar** — Added per-grant Kiro bonus-credit balances and expiry dates, with a regression test for named CLI grants. Shipped in [v0.86.0](https://github.com/steipete/CodexBar/releases/tag/v0.86.0). [PR #5237](https://github.com/steipete/CodexBar/pull/5237)
 
 ---
 

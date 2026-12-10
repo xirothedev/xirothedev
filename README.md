@@ -90,6 +90,21 @@ Building production systems since 2022: **700+ PRs merged across three live plat
 
 ---
 
+## 🤝 Open-source contributions
+
+**Merged**
+
+- **CodexBar** — Added per-grant Kiro bonus-credit balances and expiry dates, with a regression test for named CLI grants. Shipped in [v0.86.0](https://github.com/steipete/CodexBar/releases/tag/v0.86.0). [PR #5237](https://github.com/steipete/CodexBar/pull/5237)
+- **discord.ts** — Fixed dependency resolution across imported modules and added startup and shutdown lifecycle hooks with regression tests. [PR #79](https://github.com/discord-ts-dev/discord.ts/pull/79)
+- **OpenOffice** — Added session compaction that prunes older tool outputs and summarizes overflow while preserving recent turns. [PR #46](https://github.com/The-Resonance-Team/openoffice/pull/46)
+
+**In review**
+
+- **OpenCode** — Proposed recoverable forwarding for experimental machine links and opt-in public relays. [PR #67111](https://github.com/anomalyco/opencode/pull/67111)
+- **Vercel Emulate** — Co-authored a change to sign Resend webhooks with Svix and emulate the Webhooks API. [PR #396](https://github.com/vercel-labs/emulate/pull/396)
+
+---
+
 ## 🛠️ Stack
 
 **Backend**

@@ -24,7 +24,9 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4.4.0
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Detect Bun project
         id: project

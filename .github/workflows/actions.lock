@@ -4,33 +4,29 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/bun-ci.yml':
-        - 'actions/checkout@v4.4.0'
-        - 'oven-sh/setup-bun@v2'
+        - 'actions/checkout@v7.0.1'
+        - 'oven-sh/setup-bun@v2.2.0'
+    '.github/workflows/codeql.yml': []
     '.github/workflows/contributor-check.yml':
-        - 'actions/checkout@v4.3.1'
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/pr-hygiene.yml': []
     '.github/workflows/secret-scan.yml': []
     '.github/workflows/snake.yml':
-        - 'crazy-max/ghaction-github-pages@v4.2.0'
+        - 'crazy-max/ghaction-github-pages@v5.1.0'
         - 'platane/snk@v3.5.0'
 dependencies:
-    'actions/checkout@v4.3.1':
-        ref: 'v4.3.1'
-        commit: 'sha1-34e114876b0b11c390a56381ad16ebd13914f8d5'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/checkout@v4.4.0':
-        ref: 'v4.4.0'
-        commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
-        owner_id: 44036562
-        repo_id: 197814629
-    'crazy-max/ghaction-github-pages@v4.2.0':
-        ref: 'v4.2.0'
-        commit: 'sha1-df5cc2bfa78282ded844b354faee141f06b41865'
+    'crazy-max/ghaction-github-pages@v5.1.0':
+        ref: 'v5.1.0'
+        commit: 'sha1-80cf0dddcbee30a0e5f9da6af0402c3aef8d1856'
         owner_id: 1951866
         repo_id: 205586305
-    'oven-sh/setup-bun@v2':
-        ref: 'v2'
+    'oven-sh/setup-bun@v2.2.0':
+        ref: 'v2.2.0'
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635

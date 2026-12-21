@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: contributor-check-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -27,6 +27,7 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Check for unmapped contributor emails
         shell: bash
